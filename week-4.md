@@ -1,17 +1,17 @@
-# Week 3: Requirement Gathering & Existing System Survey  
-**Date:** 18/08/2025 – 23/08/2025  
+# Week 4: Designing of the System  
+**Date:** 25/08/2025 – 30/08/2025  
 
 **Activities Completed:**  
-- Conducted survey on existing NGO management and dashboard systems.  
-- Studied challenges faced by NGOs like (multiple tools, lack of centralization, limited donor visibility).  
-- Collected user requirements from NGOs, donors, and volunteers.  
-- Documented functional requirements such as communication, project tracking, impact reporting, and resource management.  
-- Identified non-functional requirements like scalability, ease of use, and data security.  
+- Created initial **system architecture diagram** showing frontend, backend, and database interaction.  
+- Designed **ER diagram** for database structure (NGO, donor, volunteer, project, and beneficiary tables).  
+- Prepared **wireframes/mockups** for dashboard layout with sections for NGO profiles, project tracking, and reports.  
+- Finalized **module design**: User Management, Project Management, Impact Monitoring, Reports, and Collaboration.  
+- Ensured design aligns with project objectives of transparency, resource management, and stakeholder engagement.  
 
 **Next Plan:**  
-- Begin designing system architecture and wireframes for the dashboard.  
-- Draft module-wise functionality for project development.  
+- List out required software and hardware for implementation.  
+- Set up development environment (frontend, backend, database).  
 
 **Guide Interaction:**  
-- Presented survey findings and requirement list.  
-- Guide suggested prioritizing real-time monitoring and user-friendly visualization.  
+- Shared architecture, ER diagram, and wireframes with guide.  
+- Guide suggested keeping the interface simple and including interactive charts for impact visualization.  
