@@ -1,17 +1,18 @@
 # Week 8: Implementation Progress III and Project Monitoring II  
 **Date:** 06/10/2025 – 18/10/2025  
 
-**Activities Completed:**  
-- Added impact reporting and visualization features to the dashboard.  
-- Improved frontend with interactive charts for project outcomes.  
-- Optimized backend queries for faster data retrieval.  
-- Uploaded latest implementation updates to GitHub.  
-- Participated in **Project Monitoring – II**.  
+**Activities Completed:**
 
-**Next Plan:**  
-- Begin testing of modules and system integration.  
-- Fix bugs identified during monitoring.  
+Created complete static web pages for NGO 2
+Added eco-themed visuals, banners, and animations.
+Maintained consistent design with NGO 1 layout.
 
-**Guide Interaction:**  
-- Showed advanced implementation with visualization.  
-- Guide recommended more testing and user feedback collection.  
+**Next Plan:**
+
+Perform responsiveness testing for both NGO pages.
+Optimize page performance.
+
+**Guide Interaction:**
+
+Conducted demo for NGO 2 page.
+Feedback on visual consistency and page load time.
